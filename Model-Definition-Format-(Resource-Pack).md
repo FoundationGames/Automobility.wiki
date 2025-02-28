@@ -35,7 +35,7 @@ Model definitions describe an entity renderer that can be used for automobile pa
     - `translucent_backfaces`: Renders like `translucent` with visible backfaces (no backface culling).
     - `additive_translucent`: Renders translucency with additive blending, meaning that colors are brightened against geometry behind your model.
     - `emissive`: Renders like `additive_translucent` at full lighting, with no shading.
-- `model_layer`: The resource location of the entity model to use for this model.
+- `model_layer`: The resource location of the [entity model](https://github.com/FoundationGames/Automobility/wiki/Model-Format-(Resource-Pack)) to use for this model.
     - EX: `"mypack:my_model_layer/main"` would be located at `assets/mypack/models/entity/my_model_layer/main.json`.
 - `translation` (OPTIONAL): The x, y, and z translation of your model in blocks.
 - `rotation` (OPTIONAL): The pitch, yaw, and roll rotation (specified in that order) of your model in degrees.
