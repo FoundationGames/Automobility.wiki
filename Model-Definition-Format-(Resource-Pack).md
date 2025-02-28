@@ -1,8 +1,7 @@
-# Model Definition Format
 ## Location: `"mypack:my_model"` = `assets/mypack/automobile_models/my_model.json`
 Model definitions describe an entity renderer that can be used for automobile parts, such as frames, wheels, or engines.
 
-### Example
+## Example
 ```json
 {
     "type": "automobility:basic",
@@ -14,7 +13,7 @@ Model definitions describe an entity renderer that can be used for automobile pa
 }
 ```
 
-# Definitions
+## Definitions
 - `type`: What type of renderer to use for your model definition. Can be any one of:
     - `automobility:basic`: Renders the specified model with no animations
     - `automobility:front_attachment`: Renders the specified model attached rigidly to the frame, but the bone `main.ground` will be rendered touching the ground regardless of the vehicle's suspension if used for a front attachment.
@@ -27,7 +26,7 @@ Model definitions describe an entity renderer that can be used for automobile pa
     - `automobility:banner_rear_attachment`: Renders like `automobility:rear_attachment`, with the following bones rendered as such if used for an appropriate rear attachment:
         - `main.fake_pole` is only rendered as an item.
         - `main.pole`, `main.pole.bar`, are rendered only on the vehicle, and those two bones along with `main.flag_pole`, and `main.flag_pole.flag_bar` are bent at an angle based on the vehicle's speed.
-        - `main.flag_pole.flag_bar` is rendered as a banner, with banner patterns.
+        - `main.flag_pole.flag_bar.flag` is rendered as a banner, with banner patterns.
 - `material`: The render material to use for your model definition. Can be any one of:
     - `solid`: Renders fully opaque with no transparency or translucency.
     - `cutout`: Renders with clipped transparency. Fully transparent regions of the texture are transparent, and solid/translucent regions are opaque.
